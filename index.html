@@ -1,0 +1,109 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>LAB A — Frutiger Aero Demo</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <script src="/src/script.ts" type="module" defer></script>
+
+ 
+</head>
+<body>
+  <div id="style-links"></div>
+  <header class="site-header">
+    <div class="container">
+      <h1>Projekt LAB A — Frutiger Aero</h1>
+      <nav aria-label="Główne menu">
+        <ul class="menu">
+          <li><a href="#sekcja1">Sekcja 1</a></li>
+          <li><a href="#sekcja2">Sekcja 2</a></li>
+          <li><a href="#sekcja3">Sekcja 3</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="mega">
+    <div class="test">
+    <section id="sekcja1">
+      <h2>Wprowadzenie do stylu</h2>
+      <article>
+        <h3>Co to jest Frutiger Aero?</h3>
+        <p>Frutiger Aero to lekka, nowoczesna estetyka — czytelna typografia, zaokrąglone kształty i przestrzeń powietrzna (aero). Ten projekt pokazuje ją w praktyce.</p>
+        <p>Strona wykorzystuje animacje CSS, delikatne cienie i gradienty oraz responsywne układy.</p>
+      </article>
+      <article>
+        <h3>Dlaczego animacje?</h3>
+        <p>Animacje pomagają prowadzić wzrok użytkownika i nadają stronie nowoczesny charakter, o ile są subtelne i nie rozpraszają.</p>
+      </article>
+      <article>
+        <h3>Podstawy dostępności</h3>
+        <p>Kontrast kolorów i semantyczna struktura (nagłówki, listy, nav) zostały zachowane, aby ułatwić skanowanie treści.</p>
+      </article>
+    </section>
+
+    <section id="sekcja2">
+      <h2>Elementy strony</h2>
+      <article>
+        <h3>Typografia</h3>
+        <p>Używamy fontu 'Inter' (zbliżony do Frutiger pod względem czytelności). Wielkości są skalowane w zależności od szerokości ekranu.</p>
+      </article>
+      <article>
+        <h3>Karty informacyjne</h3>
+        <p>Karty mają zaokrąglone rogi, delikatny cień i animowane wejście (fade + float), aby sprawiać wrażenie "aero".</p>
+      </article>
+      <article>
+        <h3>Przyciski i przełącznik stylów</h3>
+        <p>Przycisk przełączający style dodaje interaktywności — skrypt w head zajmuje się przełączaniem plików CSS.</p>
+      </article>
+    </section>
+
+    <section id="sekcja3">
+      <h2>Lista i przykłady</h2>
+      <article>
+        <h3>Lista punktowa</h3>
+        <ul>
+          <li>czytelna typografia</li>
+          <li>przestrzeń między elementami</li>
+          <li>subtelne animacje</li>
+          <li>responsywność</li>
+        </ul>
+      </article>
+      <article>
+        <h3>Lista numerowana</h3>
+        <ol>
+          <li>Zaprojektuj układ mobilny</li>
+          <li>Dodaj animacje wejścia</li>
+          <li>Sprawdź kontrast i dostępność</li>
+        </ol>
+      </article>
+      <article>
+        <h3>Opis (dl)</h3>
+        <dl>
+          <dt>Frutiger Aero</dt>
+          <dd>Styl oparty na czytelnej typografii, przestrzeni i delikatnych efektach.</dd>
+          <dt>Responsywność</dt>
+          <dd>Dostosowanie układu do szerokości ekranu i rozmiaru tekstu.</dd>
+        </dl>
+      </article>
+    </section>
+  </div>
+</div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 LAB A — Strona demonstracyjna • Autor: Student</p>
+      <p>Styl: Frutiger Aero — wybierz inny wygląd używając przycisku przełączającego style (wstrzyknięty przez skrypt).</p>
+    </div>
+  </footer>
+
+
+</body>
+</html>
